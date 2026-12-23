@@ -65,7 +65,7 @@ on:
 
 jobs:
   orchestrate:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     name: Orchestrate Continuum
     outputs:
       route: ${{ steps.analyze.outputs.route }}
