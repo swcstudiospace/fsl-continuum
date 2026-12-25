@@ -23,7 +23,7 @@ jobs:
   # Wave 1: Foundation (Features 1-5)
   wave1-foundation:
     if: ${{ github.event.inputs.feature_wave == '1' || github.event.inputs.feature_wave == 'all' }}
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     name: 🌱 Wave 1 - Foundation
     steps:
       - uses: actions/checkout@v3
@@ -56,7 +56,7 @@ jobs:
   # Wave 2: Optimization (Features 6-10)
   wave2-optimization:
     if: ${{ github.event.inputs.feature_wave == '2' || github.event.inputs.feature_wave == 'all' }}
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     name: 💰 Wave 2 - Optimization
     steps:
       - uses: actions/checkout@v3
@@ -89,7 +89,7 @@ jobs:
   # Wave 3: Advanced (Features 11-15)
   wave3-advanced:
     if: ${{ github.event.inputs.feature_wave == '3' || github.event.inputs.feature_wave == 'all' }}
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     name: 🏛️ Wave 3 - Advanced
     steps:
       - uses: actions/checkout@v3
@@ -122,7 +122,7 @@ jobs:
   # Wave 4: Enterprise (Features 16-20)
   wave4-enterprise:
     if: ${{ github.event.inputs.feature_wave == '4' || github.event.inputs.feature_wave == 'all' }}
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     name: 🔐 Wave 4 - Enterprise
     steps:
       - uses: actions/checkout@v3
@@ -156,7 +156,7 @@ jobs:
   fsl-summary:
     needs: [wave1-foundation, wave2-optimization, wave3-advanced, wave4-enterprise]
     if: always()
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     name: 📊 FSL Pipeline Summary
     steps:
       - name: Generate FSL Summary
